@@ -1,0 +1,8 @@
+{
+  "name": "Monthly Habit & Mood Tracker Maker",
+  "description": "Create and download a 100% vector printable monthly habit tracker and daily mood pixel grid for US Letter and A4 paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
