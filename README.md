@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Monthly Habit & Mood Tracker Maker
 
 Design and print a clean, calendar-accurate monthly habit and mood tracker in seconds—right from your browser. **Monthly Habit & Mood Tracker Maker** automatically generates exact day columns (28 to 31 days, including leap years) with weekday initials and subtle weekend shading, lets you customize up to 15 daily habits with optional monthly goals, pairs your sheet with an aligned **Daily Mood Pixel Grid** or **Monthly Reflection Lines**, and exports a crisp 100% vector PDF for US Letter or A4 paper.
